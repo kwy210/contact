@@ -1,0 +1,39 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.office</groupId>
+  <artifactId>contact</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  
+<!-- spring-context 모듈 => main 레파지토리(서버) 에서 다운 받아옴 나에 로컬 레파지토리에 다운 받아서 씀  5.2.9.RELEASE 이 가장 안전한 버전-->
+  <dependencies>
+    <dependency>
+        <groupId>org.springframework</groupId>
+        <artifactId>spring-context</artifactId>
+        <version>5.2.9.RELEASE</version>
+    </dependency>
+    
+    <!-- Source: https://mvnrepository.com/artifact/javax.annotation/javax.annotation-api -->
+	<dependency>
+    	<groupId>javax.annotation</groupId>
+    	<artifactId>javax.annotation-api</artifactId>
+    	<version>1.3.2</version>
+	</dependency>
+    
+  </dependencies>
+  
+  <!-- 빌드 설정 -->
+  <build>
+    <plugins>
+        <plugin>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>3.1</version>
+            <configuration>
+                <source>11</source>
+                <target>11</target>
+                <encoding>utf-8</encoding>
+            </configuration>
+        </plugin>
+    </plugins>
+  </build>
+  
+</project>
